@@ -1,0 +1,1 @@
+Run -> Edit Configuration -> program arguments -> "[host] [port] [username] [password]" 

@@ -1,7 +1,5 @@
-[Home](https://github.com/psu-agile-group/FTP-Client/wiki/Home)
-
-[Repo](https://github.com/psu-agile-group/FTP-Client)
-
-[Setup](https://github.com/psu-agile-group/FTP-Client/wiki/Setup)
-
-[Run](https://github.com/psu-agile-group/FTP-Client/wiki/Run)
+* [Home](https://github.com/psu-agile-group/FTP-Client/wiki/Home)
+* [Setup](https://github.com/psu-agile-group/FTP-Client/wiki/Setup)
+* [Git](https://github.com/psu-agile-group/FTP-Client/wiki/Run)
+* [Run](https://github.com/psu-agile-group/FTP-Client/wiki/Run)
+* [Repo](https://github.com/psu-agile-group/FTP-Client)
